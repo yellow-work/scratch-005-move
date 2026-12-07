@@ -1,0 +1,9 @@
+[project]
+name = "scratch-005-move"
+
+[github_project]
+owner = "yellow-work"
+number = 1
+
+[review]
+required_approvals = 0
